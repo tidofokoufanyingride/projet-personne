@@ -1,0 +1,146 @@
+\hypertarget{AnnuaireTesteur_8cpp}{}\doxysection{tests/\+Annuaire\+Testeur.cpp File Reference}
+\label{AnnuaireTesteur_8cpp}\index{tests/AnnuaireTesteur.cpp@{tests/AnnuaireTesteur.cpp}}
+
+
+tests de la classe Annuaire  
+
+
+{\ttfamily \#include $<$gtest/gtest.\+h$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include \char`\"{}Date.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Entraineur.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Annuaire.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Personne.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Joueur.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Personne\+Exception.\+h\char`\"{}}\newline
+Include dependency graph for Annuaire\+Testeur.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{AnnuaireTesteur_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}
+\begin{DoxyCompactList}\small\item\em Création d\textquotesingle{}une fixture à utiliser pour tester les méthodes public de la classe insertion des personnes par la methode ajouter\+Personne() et verification des paramètres entrées. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_a15abad77846d7f1b69622e6b6690b375}{TEST}} (\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}}, Constructeur)
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_a7b25551e555e6ea8709cad11f690ddb5}{TEST}} (\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}}, Constructeur\+Copie)
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_a8e6b34f7055799fd4b40deed2ac8158c}{TEST}} (\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}}, Constructeur\+Assignation)
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_a359dc30d7e0b13731ed45335729f4958}{TEST}} (\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}}, Constructeur\+Nom\+Invalide)
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_a69b13030148bea6b8120118456fd29d0}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}, req\+Nom\+Club)
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_af238956862878eab80c448918789501c}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}, \mbox{\hyperlink{classhockey_1_1PersonneDejaPresenteException}{Personne\+Deja\+Presente\+Exception}})
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_aee952b2f5c7f5120671a13d6c8c5d7e5}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}, \mbox{\hyperlink{classhockey_1_1PersonneAbsenteException}{Personne\+Absente\+Exception}})
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_ae40cd7fcda17394266f7a17363c07b55}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}, nbre\+Personne\+Enregistre)
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_a1c2e19b10b62345339acfc27d81a85ea}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}, supprimer\+Personne)
+\item 
+\mbox{\hyperlink{AnnuaireTesteur_8cpp_a53c0c1503fd118aa5034925001595c0f}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}, req\+Annuaire\+Formate)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+tests de la classe Annuaire 
+
+\begin{DoxyAuthor}{Author}
+\+: TIDO FOKOU FANY INGRIDE \& ABDOUL RAOUF AYOUBA WISSINA
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+11 decembre 2023 
+\end{DoxyDate}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_a15abad77846d7f1b69622e6b6690b375}\label{AnnuaireTesteur_8cpp_a15abad77846d7f1b69622e6b6690b375}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}}}]{,  }\item[{Constructeur}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000001}{Test}}]constructeur qui prend en paramètre un nom valide d\textquotesingle{}annuaire. cas valide verification des paramètres entrés \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_a8e6b34f7055799fd4b40deed2ac8158c}\label{AnnuaireTesteur_8cpp_a8e6b34f7055799fd4b40deed2ac8158c}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}}}]{,  }\item[{Constructeur\+Assignation}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000003}{Test}}]opérateur d\textquotesingle{}assignation qui construit un objet à partir d\textquotesingle{}un autre objet. \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_a7b25551e555e6ea8709cad11f690ddb5}\label{AnnuaireTesteur_8cpp_a7b25551e555e6ea8709cad11f690ddb5}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}}}]{,  }\item[{Constructeur\+Copie}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000002}{Test}}]Constructeur par copie d\textquotesingle{}un annuaire à partir d\textquotesingle{}un annuaire passé en paramètre. \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_a359dc30d7e0b13731ed45335729f4958}\label{AnnuaireTesteur_8cpp_a359dc30d7e0b13731ed45335729f4958}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}}}]{,  }\item[{Constructeur\+Nom\+Invalide}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000004}{Test}}]cas invalide de constructeur avec nom invalide. \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_ae40cd7fcda17394266f7a17363c07b55}\label{AnnuaireTesteur_8cpp_ae40cd7fcda17394266f7a17363c07b55}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [1/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}}]{,  }\item[{nbre\+Personne\+Enregistre}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000008}{Test}}]Test de la méthode nbre\+Personne\+Enregistre() Cas valide\+: vérifier le retour du nombre de personnes enregistrées dans l\textquotesingle{}annuaire Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_aee952b2f5c7f5120671a13d6c8c5d7e5}\label{AnnuaireTesteur_8cpp_aee952b2f5c7f5120671a13d6c8c5d7e5}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [2/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}}]{,  }\item[{\mbox{\hyperlink{classhockey_1_1PersonneAbsenteException}{Personne\+Absente\+Exception}}}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000007}{Test}}]Test de la lancer de l\textquotesingle{}exception Personne\+Absente\+Exception Cas valide\+: vérifier si la methode supprimer\+Personne lance bien une exception lorsque la personne n\textquotesingle{}est pas présente dans l\textquotesingle{}annuaire. cas valide 1 cas invalide 1 \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_af238956862878eab80c448918789501c}\label{AnnuaireTesteur_8cpp_af238956862878eab80c448918789501c}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [3/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}}]{,  }\item[{\mbox{\hyperlink{classhockey_1_1PersonneDejaPresenteException}{Personne\+Deja\+Presente\+Exception}}}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000006}{Test}}]Test de la lancer de l\textquotesingle{}exception Personne\+Deja\+Presente\+Exception Cas valide\+: vérifier si la methode ajouter\+Personne lance bien une exception lorsque la personne est déjà présente dans l\textquotesingle{}annuaire. cas invalide 1 \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_a53c0c1503fd118aa5034925001595c0f}\label{AnnuaireTesteur_8cpp_a53c0c1503fd118aa5034925001595c0f}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [4/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}}]{,  }\item[{req\+Annuaire\+Formate}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000010}{Test}}]Test de la méthode req\+Annuaire\+Formate() Cas valides\+: vérifier le retour des informations sur les personnes entrées dans l\textquotesingle{}annuaire. Cas invalides\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_a69b13030148bea6b8120118456fd29d0}\label{AnnuaireTesteur_8cpp_a69b13030148bea6b8120118456fd29d0}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [5/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}}]{,  }\item[{req\+Nom\+Club}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000005}{Test}}]Test de la méthode req\+Num\+Club() Cas valide\+: vérifier la valeur de retour du nom de l\textquotesingle{}annuaire. Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{AnnuaireTesteur_8cpp_a1c2e19b10b62345339acfc27d81a85ea}\label{AnnuaireTesteur_8cpp_a1c2e19b10b62345339acfc27d81a85ea}} 
+\index{AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!AnnuaireTesteur.cpp@{AnnuaireTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [6/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnAnnuaire}{Un\+Annuaire}}}]{,  }\item[{supprimer\+Personne}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000009}{Test}}]Test de la méthode supprimer\+Personne() Cas valide\+: vérifier le retour du nombre de personnes enregistrées dans l\textquotesingle{}annuaire après l\textquotesingle{}utilisation de la méthode supprimer\+Personne.\end{DoxyRefDesc}

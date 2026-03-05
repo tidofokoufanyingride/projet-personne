@@ -1,0 +1,158 @@
+\hypertarget{classhockey_1_1Annuaire}{}\doxysection{hockey\+::Annuaire Class Reference}
+\label{classhockey_1_1Annuaire}\index{hockey::Annuaire@{hockey::Annuaire}}
+
+
+classe qui compte un annuaire dans lequel est enregistré les personnes.  
+
+
+
+
+{\ttfamily \#include $<$Annuaire.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classhockey_1_1Annuaire_ab14370b60332b0c7d4cbe20d63f3c3a2}{Annuaire}} (std\+::string \&p\+\_\+nom\+Club)
+\begin{DoxyCompactList}\small\item\em constructeur avec passage de paramètres construction d\textquotesingle{}un objet de type \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} avec les paramètres passés. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classhockey_1_1Annuaire_a72d2cf91ab310b2f36011ba4639bdcf3}{req\+Nom\+Club}} () const
+\begin{DoxyCompactList}\small\item\em Accesseur du nom de l\textquotesingle{}annuaire. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classhockey_1_1Annuaire_aeff0cd6d9a642384619e73131695eb1e}{nbre\+Personne\+Enregistre}} () const
+\begin{DoxyCompactList}\small\item\em Compte le nombre de personnes dans l\textquotesingle{}annuaire. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classhockey_1_1Annuaire_a14257b2cc11fc7bc5fc2c930c4c23785}\label{classhockey_1_1Annuaire_a14257b2cc11fc7bc5fc2c930c4c23785}} 
+void \mbox{\hyperlink{classhockey_1_1Annuaire_a14257b2cc11fc7bc5fc2c930c4c23785}{ajouter\+Personne}} (const \mbox{\hyperlink{classhockey_1_1Personne}{Personne}} \&p\+\_\+personne)
+\begin{DoxyCompactList}\small\item\em clone une personne puis l\textquotesingle{}ajoute dans le vecteur m\+\_\+membres si cette personne n\textquotesingle{}est pas préalablement déja présente une exception est lancée lorsqu\textquotesingle{}une personne est déja présente pour éviter les doublons. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classhockey_1_1Annuaire_a7dfc4e2744d1d84b3247dffccc422f35}{req\+Annuaire\+Formate}} () const
+\begin{DoxyCompactList}\small\item\em Affiche chaque personne dans l\textquotesingle{}annuaire en fonction de son type en parcourant le vecteur. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classhockey_1_1Annuaire_a9ced0f8c3c376e8e114ef04fd6b21e75}{Annuaire}} (const \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} \&p\+\_\+annuaire)
+\begin{DoxyCompactList}\small\item\em constructeur par copie construction d\textquotesingle{}un objet de type \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} à partir d\textquotesingle{}un autre annuaire. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} \& \mbox{\hyperlink{classhockey_1_1Annuaire_a1c30829ff248b46717d93583d94bdfa1}{operator=}} (const \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} \&p\+\_\+annuaire)
+\begin{DoxyCompactList}\small\item\em opérateur d\textquotesingle{}assignation construction d\textquotesingle{}un objet de type \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} à partir de l\textquotesingle{}opérateur =. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classhockey_1_1Annuaire_a0d2c9647db4f3685a19dc5a7837b4a6e}{supprimer\+Personne}} (const std\+::string \&p\+\_\+nom, const std\+::string \&p\+\_\+prenom, const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&p\+\_\+date\+Naissance)
+\begin{DoxyCompactList}\small\item\em méthode qui supprime une personne dans l\textquotesingle{}annuaire mais elle cherche d\textquotesingle{}abord si la personne existe dans l\textquotesingle{}annuaire ou pas en parcourant le vecteur m\+\_\+membres. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+classe qui compte un annuaire dans lequel est enregistré les personnes. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classhockey_1_1Annuaire_ab14370b60332b0c7d4cbe20d63f3c3a2}\label{classhockey_1_1Annuaire_ab14370b60332b0c7d4cbe20d63f3c3a2}} 
+\index{hockey::Annuaire@{hockey::Annuaire}!Annuaire@{Annuaire}}
+\index{Annuaire@{Annuaire}!hockey::Annuaire@{hockey::Annuaire}}
+\doxysubsubsection{\texorpdfstring{Annuaire()}{Annuaire()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily hockey\+::\+Annuaire\+::\+Annuaire (\begin{DoxyParamCaption}\item[{std\+::string \&}]{p\+\_\+nom\+Club }\end{DoxyParamCaption})}
+
+
+
+constructeur avec passage de paramètres construction d\textquotesingle{}un objet de type \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} avec les paramètres passés. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em p\+\_\+nom\+Club} & le nom de l\textquotesingle{}annuaire . \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+p\+\_\+nom\+Club est validé par la fonction valider\+Format\+Nom. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+m\+\_\+nom\+Club prend la valeur de p\+\_\+nom\+Club. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classhockey_1_1Annuaire_a9ced0f8c3c376e8e114ef04fd6b21e75}\label{classhockey_1_1Annuaire_a9ced0f8c3c376e8e114ef04fd6b21e75}} 
+\index{hockey::Annuaire@{hockey::Annuaire}!Annuaire@{Annuaire}}
+\index{Annuaire@{Annuaire}!hockey::Annuaire@{hockey::Annuaire}}
+\doxysubsubsection{\texorpdfstring{Annuaire()}{Annuaire()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily hockey\+::\+Annuaire\+::\+Annuaire (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} \&}]{p\+\_\+annuaire }\end{DoxyParamCaption})}
+
+
+
+constructeur par copie construction d\textquotesingle{}un objet de type \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} à partir d\textquotesingle{}un autre annuaire. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em p\+\_\+annuaire} & un objet de type annuaire. Note\+: Pour avoir p\+\_\+annuaire on vérifie le contrat. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classhockey_1_1Annuaire_aeff0cd6d9a642384619e73131695eb1e}\label{classhockey_1_1Annuaire_aeff0cd6d9a642384619e73131695eb1e}} 
+\index{hockey::Annuaire@{hockey::Annuaire}!nbrePersonneEnregistre@{nbrePersonneEnregistre}}
+\index{nbrePersonneEnregistre@{nbrePersonneEnregistre}!hockey::Annuaire@{hockey::Annuaire}}
+\doxysubsubsection{\texorpdfstring{nbrePersonneEnregistre()}{nbrePersonneEnregistre()}}
+{\footnotesize\ttfamily int hockey\+::\+Annuaire\+::nbre\+Personne\+Enregistre (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Compte le nombre de personnes dans l\textquotesingle{}annuaire. 
+
+\begin{DoxyReturn}{Returns}
+le taille du vecteur m\+\_\+membres 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classhockey_1_1Annuaire_a1c30829ff248b46717d93583d94bdfa1}\label{classhockey_1_1Annuaire_a1c30829ff248b46717d93583d94bdfa1}} 
+\index{hockey::Annuaire@{hockey::Annuaire}!operator=@{operator=}}
+\index{operator=@{operator=}!hockey::Annuaire@{hockey::Annuaire}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} \& hockey\+::\+Annuaire\+::operator= (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} \&}]{p\+\_\+annuaire }\end{DoxyParamCaption})}
+
+
+
+opérateur d\textquotesingle{}assignation construction d\textquotesingle{}un objet de type \mbox{\hyperlink{classhockey_1_1Annuaire}{Annuaire}} à partir de l\textquotesingle{}opérateur =. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em p\+\_\+annuaire} & un objet de type annuaire. Note\+: Pour avoir p\+\_\+annuaire on vérifie le contrat. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classhockey_1_1Annuaire_a7dfc4e2744d1d84b3247dffccc422f35}\label{classhockey_1_1Annuaire_a7dfc4e2744d1d84b3247dffccc422f35}} 
+\index{hockey::Annuaire@{hockey::Annuaire}!reqAnnuaireFormate@{reqAnnuaireFormate}}
+\index{reqAnnuaireFormate@{reqAnnuaireFormate}!hockey::Annuaire@{hockey::Annuaire}}
+\doxysubsubsection{\texorpdfstring{reqAnnuaireFormate()}{reqAnnuaireFormate()}}
+{\footnotesize\ttfamily string hockey\+::\+Annuaire\+::req\+Annuaire\+Formate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Affiche chaque personne dans l\textquotesingle{}annuaire en fonction de son type en parcourant le vecteur. 
+
+\begin{DoxyReturn}{Returns}
+les informations des personnes ajoutées dans le vecteur en un string. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classhockey_1_1Annuaire_a72d2cf91ab310b2f36011ba4639bdcf3}\label{classhockey_1_1Annuaire_a72d2cf91ab310b2f36011ba4639bdcf3}} 
+\index{hockey::Annuaire@{hockey::Annuaire}!reqNomClub@{reqNomClub}}
+\index{reqNomClub@{reqNomClub}!hockey::Annuaire@{hockey::Annuaire}}
+\doxysubsubsection{\texorpdfstring{reqNomClub()}{reqNomClub()}}
+{\footnotesize\ttfamily const string \& hockey\+::\+Annuaire\+::req\+Nom\+Club (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Accesseur du nom de l\textquotesingle{}annuaire. 
+
+\begin{DoxyReturn}{Returns}
+le nom 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classhockey_1_1Annuaire_a0d2c9647db4f3685a19dc5a7837b4a6e}\label{classhockey_1_1Annuaire_a0d2c9647db4f3685a19dc5a7837b4a6e}} 
+\index{hockey::Annuaire@{hockey::Annuaire}!supprimerPersonne@{supprimerPersonne}}
+\index{supprimerPersonne@{supprimerPersonne}!hockey::Annuaire@{hockey::Annuaire}}
+\doxysubsubsection{\texorpdfstring{supprimerPersonne()}{supprimerPersonne()}}
+{\footnotesize\ttfamily void hockey\+::\+Annuaire\+::supprimer\+Personne (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{p\+\_\+nom,  }\item[{const std\+::string \&}]{p\+\_\+prenom,  }\item[{const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&}]{p\+\_\+date\+Naissance }\end{DoxyParamCaption})}
+
+
+
+méthode qui supprime une personne dans l\textquotesingle{}annuaire mais elle cherche d\textquotesingle{}abord si la personne existe dans l\textquotesingle{}annuaire ou pas en parcourant le vecteur m\+\_\+membres. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em p\+\_\+nom} & le nom de la personne dont on veut vérifier la presence dans l\textquotesingle{}annuaire. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+prenom} & le prénom de la personne dont on veut vérifier la presence dans l\textquotesingle{}annuaire. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+date\+Naissance} & la date de naissance de la personne dont on veut vérifier la presence dans l\textquotesingle{}annuaire. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+elle soulève une exception lorsque la personne à supprimer n\textquotesingle{}est pas enregistré dans l\textquotesingle{}annuaire. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Annuaire_8h}{Annuaire.\+h}}\item 
+\mbox{\hyperlink{Annuaire_8cpp}{Annuaire.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,6 @@
+<map id="Joueur.h" name="Joueur.h">
+<area shape="rect" id="node1" title="prototype de la classe Joueur dérivé de la classe Personne" alt="" coords="177,5,251,32"/>
+<area shape="rect" id="node2" href="$Joueur_8cpp.html" title="Implementation de la classe Joueur dérivé de la classe Personne." alt="" coords="5,80,95,107"/>
+<area shape="rect" id="node3" href="$AnnuaireTesteur_8cpp.html" title="tests de la classe Annuaire" alt="" coords="119,80,309,107"/>
+<area shape="rect" id="node4" href="$JoueurTesteur_8cpp.html" title="tests de la classe Joueur" alt="" coords="333,80,505,107"/>
+</map>

@@ -1,0 +1,143 @@
+\hypertarget{PersonneTesteur_8cpp}{}\doxysection{tests/\+Personne\+Testeur.cpp File Reference}
+\label{PersonneTesteur_8cpp}\index{tests/PersonneTesteur.cpp@{tests/PersonneTesteur.cpp}}
+
+
+tests de la classe Personne  
+
+
+{\ttfamily \#include $<$gtest/gtest.\+h$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include \char`\"{}Date.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Personne.\+h\char`\"{}}\newline
+Include dependency graph for Personne\+Testeur.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{PersonneTesteur_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classPersonneTesteur}{Personne\+Testeur}}
+\begin{DoxyCompactList}\small\item\em Classe de test dérivé de la classe Personne sans aucune methode ajoutée. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classunePersonne}{une\+Personne}}
+\begin{DoxyCompactList}\small\item\em Creation d’une fixture a utiliser pour tester les methodes public de la classe personne. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_a8d20ce1af366a9c291d3e839f5f75dca}{TEST}} (\mbox{\hyperlink{classhockey_1_1Personne}{Personne}}, Constructeur)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_afd30f3c4b547d4b39138fca7515ae406}{TEST}} (\mbox{\hyperlink{classhockey_1_1Personne}{Personne}}, Constructeur\+Nom\+Invalide)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_a5110445f0b5fb649421c0605f9755fec}{TEST}} (\mbox{\hyperlink{classhockey_1_1Personne}{Personne}}, Constructeur\+Prenom\+Invalide)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_a2c8659b6c8fd1deb971c534d561ef7bc}{TEST}} (\mbox{\hyperlink{classhockey_1_1Personne}{Personne}}, Constructeur\+Invalide\+Telephone)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_a90080ff8befd4eb6ca50d5765104e05f}{TEST\+\_\+F}} (\mbox{\hyperlink{classunePersonne}{une\+Personne}}, req\+Nom)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_ad0a564dad9268cf595def9767727e8ee}{TEST\+\_\+F}} (\mbox{\hyperlink{classunePersonne}{une\+Personne}}, req\+Prenom)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_a2abcd03dc95f0c145217ef6bf37a37a7}{TEST\+\_\+F}} (\mbox{\hyperlink{classunePersonne}{une\+Personne}}, req\+Date\+Naissance)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_a80bdb5028c5ea38af33c863119fa4c78}{TEST\+\_\+F}} (\mbox{\hyperlink{classunePersonne}{une\+Personne}}, req\+Telephone)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_ac3d52dd7259a87f30fa897b59a8b390b}{TEST\+\_\+F}} (\mbox{\hyperlink{classunePersonne}{une\+Personne}}, asg\+Telephone)
+\item 
+\mbox{\hyperlink{PersonneTesteur_8cpp_a0dc83fa9353f2969c54cbc742e8a9512}{TEST\+\_\+F}} (\mbox{\hyperlink{classunePersonne}{une\+Personne}}, req\+Personne\+Formate)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+tests de la classe Personne 
+
+\begin{DoxyAuthor}{Author}
+\+: TIDO FOKOU FANY INGRIDE
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+01 novembre 2023 
+\end{DoxyDate}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_a8d20ce1af366a9c291d3e839f5f75dca}\label{PersonneTesteur_8cpp_a8d20ce1af366a9c291d3e839f5f75dca}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Personne}{Personne}}}]{,  }\item[{Constructeur}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000024}{Test}}]constructeur de la classe \mbox{\hyperlink{classPersonneTesteur}{Personne\+Testeur}}. cas valide verification des paramètres entrés \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_a2c8659b6c8fd1deb971c534d561ef7bc}\label{PersonneTesteur_8cpp_a2c8659b6c8fd1deb971c534d561ef7bc}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Personne}{Personne}}}]{,  }\item[{Constructeur\+Invalide\+Telephone}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000027}{Test}}]constructeur de la classe \mbox{\hyperlink{classPersonneTesteur}{Personne\+Testeur}}. cas invalide avec le numéro de téléphone(format) non valide \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_afd30f3c4b547d4b39138fca7515ae406}\label{PersonneTesteur_8cpp_afd30f3c4b547d4b39138fca7515ae406}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Personne}{Personne}}}]{,  }\item[{Constructeur\+Nom\+Invalide}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000025}{Test}}]constructeur de la classe \mbox{\hyperlink{classPersonneTesteur}{Personne\+Testeur}}. cas invalide avec un nom pas valide \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_a5110445f0b5fb649421c0605f9755fec}\label{PersonneTesteur_8cpp_a5110445f0b5fb649421c0605f9755fec}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Personne}{Personne}}}]{,  }\item[{Constructeur\+Prenom\+Invalide}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000026}{Test}}]constructeur de la classe \mbox{\hyperlink{classPersonneTesteur}{Personne\+Testeur}}. cas invalide avec prénom non valide \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_ac3d52dd7259a87f30fa897b59a8b390b}\label{PersonneTesteur_8cpp_ac3d52dd7259a87f30fa897b59a8b390b}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [1/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classunePersonne}{une\+Personne}}}]{,  }\item[{asg\+Telephone}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000032}{Test}}]Test de la méthode asg\+Telephone() Cas valide\+: vérifier la valeur de retour du numéro de téléphone après l\textquotesingle{}assignation. Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_a2abcd03dc95f0c145217ef6bf37a37a7}\label{PersonneTesteur_8cpp_a2abcd03dc95f0c145217ef6bf37a37a7}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [2/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classunePersonne}{une\+Personne}}}]{,  }\item[{req\+Date\+Naissance}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000030}{Test}}]Test de la méthode req\+Date\+Naissance() Cas valide\+: vérifier la valeur de retour de la date de naissance de la personne. Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_a90080ff8befd4eb6ca50d5765104e05f}\label{PersonneTesteur_8cpp_a90080ff8befd4eb6ca50d5765104e05f}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [3/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classunePersonne}{une\+Personne}}}]{,  }\item[{req\+Nom}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000028}{Test}}]Test de la méthode req\+Nom() Cas valide\+: vérifier la valeur de retour du nom de la personne Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_a0dc83fa9353f2969c54cbc742e8a9512}\label{PersonneTesteur_8cpp_a0dc83fa9353f2969c54cbc742e8a9512}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [4/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classunePersonne}{une\+Personne}}}]{,  }\item[{req\+Personne\+Formate}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000033}{Test}}]Test de la méthode req\+Personne\+Formate(); Cas valide\+: vérifier les informations sur l’objet Personne Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_ad0a564dad9268cf595def9767727e8ee}\label{PersonneTesteur_8cpp_ad0a564dad9268cf595def9767727e8ee}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [5/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classunePersonne}{une\+Personne}}}]{,  }\item[{req\+Prenom}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000029}{Test}}]Test de la méthode req\+Prenom() Cas valide\+: vérifier la valeur de retour du prénom de la personne Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{PersonneTesteur_8cpp_a80bdb5028c5ea38af33c863119fa4c78}\label{PersonneTesteur_8cpp_a80bdb5028c5ea38af33c863119fa4c78}} 
+\index{PersonneTesteur.cpp@{PersonneTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!PersonneTesteur.cpp@{PersonneTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [6/6]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classunePersonne}{une\+Personne}}}]{,  }\item[{req\+Telephone}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000031}{Test}}]Test de la méthode req\+Telephone() Cas valide\+: vérifier la valeur de retour du numéro de téléphone de la personne. Cas invalide\+: aucun \end{DoxyRefDesc}

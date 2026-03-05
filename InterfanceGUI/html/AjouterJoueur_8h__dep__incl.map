@@ -1,0 +1,5 @@
+<map id="AjouterJoueur.h" name="AjouterJoueur.h">
+<area shape="rect" id="node1" title="Prototype de la classe AjouterJoueur qui permet de récupérer les informations entrées par l&#39;utilisate..." alt="" coords="91,5,213,32"/>
+<area shape="rect" id="node2" href="$AjouterJoueur_8cpp.html" title="Implementation de la classe AjouterJoueur qui permet de récupérer les informations entrées par l&#39;util..." alt="" coords="5,80,141,107"/>
+<area shape="rect" id="node3" href="$AnnuaireGUI_8cpp.html" title="Implementation des actions à effectuer dans la fenêtre entrées par l&#39;utilisateur dans la fenêtre pour..." alt="" coords="165,80,296,107"/>
+</map>

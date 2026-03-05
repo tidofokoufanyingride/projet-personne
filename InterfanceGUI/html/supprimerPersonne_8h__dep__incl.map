@@ -1,0 +1,5 @@
+<map id="supprimerPersonne.h" name="supprimerPersonne.h">
+<area shape="rect" id="node1" title="Prototype de la classe supprimerPersonne qui permet de récupérer les informations entrées par l&#39;utili..." alt="" coords="79,5,239,32"/>
+<area shape="rect" id="node2" href="$AnnuaireGUI_8cpp.html" title="Implementation des actions à effectuer dans la fenêtre entrées par l&#39;utilisateur dans la fenêtre pour..." alt="" coords="5,80,136,107"/>
+<area shape="rect" id="node3" href="$supprimerPersonne_8cpp.html" title="Implementation de la classe supprimerPersonne qui permet de récupérer les informations entrées par l&#39;..." alt="" coords="161,80,335,107"/>
+</map>

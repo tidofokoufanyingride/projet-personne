@@ -1,0 +1,5 @@
+<map id="AnnuaireGUI.h" name="AnnuaireGUI.h">
+<area shape="rect" id="node1" title="Prototype des actions effectuées dans l&#39;interface et déclaration du membre privé m_annuaire." alt="" coords="78,5,194,32"/>
+<area shape="rect" id="node2" href="$AnnuaireGUI_8cpp.html" title="Implementation des actions à effectuer dans la fenêtre entrées par l&#39;utilisateur dans la fenêtre pour..." alt="" coords="5,80,136,107"/>
+<area shape="rect" id="node3" href="$main_8cpp.html" title="permet d&#39;afficher la fenêtre principale dans laquelle on implemente les autres fenêtres." alt="" coords="160,80,243,107"/>
+</map>

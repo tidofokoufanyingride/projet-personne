@@ -1,0 +1,112 @@
+\hypertarget{EntraineurTesteur_8cpp}{}\doxysection{tests/\+Entraineur\+Testeur.cpp File Reference}
+\label{EntraineurTesteur_8cpp}\index{tests/EntraineurTesteur.cpp@{tests/EntraineurTesteur.cpp}}
+
+
+tests de la classe Entraineur  
+
+
+{\ttfamily \#include $<$gtest/gtest.\+h$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include \char`\"{}Date.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Entraineur.\+h\char`\"{}}\newline
+Include dependency graph for Entraineur\+Testeur.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{EntraineurTesteur_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classUnEntraineur}{Un\+Entraineur}}
+\begin{DoxyCompactList}\small\item\em Création d\textquotesingle{}une fixture à utiliser pour tester les méthodes public. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{EntraineurTesteur_8cpp_a2fd82d4c6458c32175a1398e6ab60cd4}{TEST}} (\mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}, Constructeur)
+\item 
+\mbox{\hyperlink{EntraineurTesteur_8cpp_a13f8d87295cd9cf5e7a8024d1f3f6be0}{TEST}} (\mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}, Constructeur\+RAMQInvalide)
+\item 
+\mbox{\hyperlink{EntraineurTesteur_8cpp_a15ef6b14f25c01497a27ae465c8ecb49}{TEST}} (\mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}, Constructeur\+Sexe\+Invalide)
+\item 
+\mbox{\hyperlink{EntraineurTesteur_8cpp_aa0e449c52ce58e9aad2c42e1758ea690}{TEST}} (\mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}, Constructeur\+Age\+Invalide)
+\item 
+\mbox{\hyperlink{EntraineurTesteur_8cpp_aa537947508652e316605453bbbce428d}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnEntraineur}{Un\+Entraineur}}, req\+Num\+RAMQ)
+\item 
+\mbox{\hyperlink{EntraineurTesteur_8cpp_a2e3a2f46cf788769d3a77b91041f7147}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnEntraineur}{Un\+Entraineur}}, req\+Sexe)
+\item 
+\mbox{\hyperlink{EntraineurTesteur_8cpp_abb2ba11dd7fed6fd503cdce02b97ebb1}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnEntraineur}{Un\+Entraineur}}, req\+Personne\+Formate)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+tests de la classe Entraineur 
+
+\begin{DoxyAuthor}{Author}
+\+: TIDO FOKOU FANY INGRIDE
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+01 novembre 2023 
+\end{DoxyDate}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{EntraineurTesteur_8cpp_a2fd82d4c6458c32175a1398e6ab60cd4}\label{EntraineurTesteur_8cpp_a2fd82d4c6458c32175a1398e6ab60cd4}} 
+\index{EntraineurTesteur.cpp@{EntraineurTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!EntraineurTesteur.cpp@{EntraineurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}}]{,  }\item[{Constructeur}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000011}{Test}}]constructeur avec paramètres. verification des informations passées \end{DoxyRefDesc}
+\mbox{\Hypertarget{EntraineurTesteur_8cpp_aa0e449c52ce58e9aad2c42e1758ea690}\label{EntraineurTesteur_8cpp_aa0e449c52ce58e9aad2c42e1758ea690}} 
+\index{EntraineurTesteur.cpp@{EntraineurTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!EntraineurTesteur.cpp@{EntraineurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}}]{,  }\item[{Constructeur\+Age\+Invalide}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000014}{Test}}]constructeur qui prend en paramètre une date de naissance invalide car pas majeur. lance une erreur de précondition \end{DoxyRefDesc}
+\mbox{\Hypertarget{EntraineurTesteur_8cpp_a13f8d87295cd9cf5e7a8024d1f3f6be0}\label{EntraineurTesteur_8cpp_a13f8d87295cd9cf5e7a8024d1f3f6be0}} 
+\index{EntraineurTesteur.cpp@{EntraineurTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!EntraineurTesteur.cpp@{EntraineurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}}]{,  }\item[{Constructeur\+RAMQInvalide}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000012}{Test}}]constructeur qui prend en paramètre un nom invalide de RAMQ. lance une erreur de précondition \end{DoxyRefDesc}
+\mbox{\Hypertarget{EntraineurTesteur_8cpp_a15ef6b14f25c01497a27ae465c8ecb49}\label{EntraineurTesteur_8cpp_a15ef6b14f25c01497a27ae465c8ecb49}} 
+\index{EntraineurTesteur.cpp@{EntraineurTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!EntraineurTesteur.cpp@{EntraineurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}}]{,  }\item[{Constructeur\+Sexe\+Invalide}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000013}{Test}}]constructeur qui prend en paramètre un caractère invalide de sexe. lance une erreur de précondition \end{DoxyRefDesc}
+\mbox{\Hypertarget{EntraineurTesteur_8cpp_aa537947508652e316605453bbbce428d}\label{EntraineurTesteur_8cpp_aa537947508652e316605453bbbce428d}} 
+\index{EntraineurTesteur.cpp@{EntraineurTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!EntraineurTesteur.cpp@{EntraineurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnEntraineur}{Un\+Entraineur}}}]{,  }\item[{req\+Num\+RAMQ}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000015}{Test}}]Test de la méthode req\+Num\+Club() Cas valide\+: vérifier le retour du numéro de RAMQ de l\textquotesingle{}entraineur. Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{EntraineurTesteur_8cpp_abb2ba11dd7fed6fd503cdce02b97ebb1}\label{EntraineurTesteur_8cpp_abb2ba11dd7fed6fd503cdce02b97ebb1}} 
+\index{EntraineurTesteur.cpp@{EntraineurTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!EntraineurTesteur.cpp@{EntraineurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnEntraineur}{Un\+Entraineur}}}]{,  }\item[{req\+Personne\+Formate}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000017}{Test}}]Test de la méthode req\+Personne\+Formate() Cas valides\+: vérifier le retour des informations sur l\textquotesingle{}entraineur. Cas invalides\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{EntraineurTesteur_8cpp_a2e3a2f46cf788769d3a77b91041f7147}\label{EntraineurTesteur_8cpp_a2e3a2f46cf788769d3a77b91041f7147}} 
+\index{EntraineurTesteur.cpp@{EntraineurTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!EntraineurTesteur.cpp@{EntraineurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnEntraineur}{Un\+Entraineur}}}]{,  }\item[{req\+Sexe}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000016}{Test}}]Test de la méthode req\+Sexe() Cas valide\+: vérifier le retour du sexe de l\textquotesingle{}entraineur Cas invalide\+: aucun \end{DoxyRefDesc}

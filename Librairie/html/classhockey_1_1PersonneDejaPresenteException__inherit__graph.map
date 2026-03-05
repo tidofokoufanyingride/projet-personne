@@ -1,0 +1,5 @@
+<map id="hockey::PersonneDejaPresenteException" name="hockey::PersonneDejaPresenteException">
+<area shape="rect" id="node1" title="Classe dérivée de la classe PersonneException cette exception est lancée lorsque l&#39;utilisateur essaie..." alt="" coords="5,155,228,196"/>
+<area shape="rect" id="node2" href="$classhockey_1_1PersonneException.html" title="Classe de parent dérivant elle aussi d&#39;une autre classe runtime_error issu de la librairie standard." alt="" coords="17,80,216,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="47,5,186,32"/>
+</map>

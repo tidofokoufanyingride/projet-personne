@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" title=" " alt="" coords="5,81,107,108"/>
+<area shape="rect" id="node2" href="$classUnAnnuaire.html" title="Création d&#39;une fixture à utiliser pour tester les méthodes public de la classe insertion des personne..." alt="" coords="159,5,257,32"/>
+<area shape="rect" id="node3" href="$classUnEntraineur.html" title="Création d&#39;une fixture à utiliser pour tester les méthodes public." alt="" coords="155,56,261,83"/>
+<area shape="rect" id="node4" href="$classUnJoueur.html" title="Création d&#39;une fixture à utiliser pour les méthodes public de la classe de test." alt="" coords="167,107,249,133"/>
+<area shape="rect" id="node5" href="$classunePersonne.html" title="Creation d’une fixture a utiliser pour tester les methodes public de la classe personne." alt="" coords="155,157,261,184"/>
+</map>

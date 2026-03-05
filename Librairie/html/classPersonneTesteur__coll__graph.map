@@ -1,0 +1,4 @@
+<map id="PersonneTesteur" name="PersonneTesteur">
+<area shape="rect" id="node1" title="Classe de test dérivé de la classe Personne sans aucune methode ajoutée." alt="" coords="8,80,137,107"/>
+<area shape="rect" id="node2" href="$classhockey_1_1Personne.html" title="Classe de parent." alt="" coords="5,5,140,32"/>
+</map>

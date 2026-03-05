@@ -1,0 +1,6 @@
+<map id="hockey::Personne" name="hockey::Personne">
+<area shape="rect" id="node1" title="Classe de parent." alt="" coords="163,5,297,32"/>
+<area shape="rect" id="node2" href="$classPersonneTesteur.html" title="Classe de test dérivé de la classe Personne sans aucune methode ajoutée." alt="" coords="5,80,135,107"/>
+<area shape="rect" id="node3" href="$classhockey_1_1Entraineur.html" title="Classe dérivée de la classe Personne." alt="" coords="159,80,301,107"/>
+<area shape="rect" id="node4" href="$classhockey_1_1Joueur.html" title="Classe de dérivé de classe Personne." alt="" coords="325,80,441,107"/>
+</map>

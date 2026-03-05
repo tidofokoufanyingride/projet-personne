@@ -1,0 +1,101 @@
+\hypertarget{JoueurTesteur_8cpp}{}\doxysection{tests/\+Joueur\+Testeur.cpp File Reference}
+\label{JoueurTesteur_8cpp}\index{tests/JoueurTesteur.cpp@{tests/JoueurTesteur.cpp}}
+
+
+tests de la classe Joueur  
+
+
+{\ttfamily \#include $<$gtest/gtest.\+h$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include \char`\"{}Date.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}Joueur.\+h\char`\"{}}\newline
+Include dependency graph for Joueur\+Testeur.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{JoueurTesteur_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classUnJoueur}{Un\+Joueur}}
+\begin{DoxyCompactList}\small\item\em Création d\textquotesingle{}une fixture à utiliser pour les méthodes public de la classe de test. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{JoueurTesteur_8cpp_a87e7cb6f6117c962b428f59641202220}{TEST}} (\mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}}, Constructeur)
+\item 
+\mbox{\hyperlink{JoueurTesteur_8cpp_a69a14562a3c7296aaed168fdde45baef}{TEST}} (\mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}}, Constructeur\+Position\+Invalide)
+\item 
+\mbox{\hyperlink{JoueurTesteur_8cpp_af3f4beb244ab7485b3d5965a68e49a44}{TEST}} (\mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}}, Constructeur\+Age\+Invalide)
+\item 
+\mbox{\hyperlink{JoueurTesteur_8cpp_a24b27e01e44f7d8c75016ff9fef8b2e2}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnJoueur}{Un\+Joueur}}, req\+Position)
+\item 
+\mbox{\hyperlink{JoueurTesteur_8cpp_a03f5604dc9b44334fae3ad5d9ac83f5a}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnJoueur}{Un\+Joueur}}, asg\+Position)
+\item 
+\mbox{\hyperlink{JoueurTesteur_8cpp_a4854e0bb0f42c5f1740ae5885cc34fb6}{TEST\+\_\+F}} (\mbox{\hyperlink{classUnJoueur}{Un\+Joueur}}, req\+Personne\+Formate)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+tests de la classe Joueur 
+
+\begin{DoxyAuthor}{Author}
+\+: TIDO FOKOU FANY INGRIDE
+\end{DoxyAuthor}
+\begin{DoxyDate}{Date}
+01 novembre 2023 
+\end{DoxyDate}
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{JoueurTesteur_8cpp_a87e7cb6f6117c962b428f59641202220}\label{JoueurTesteur_8cpp_a87e7cb6f6117c962b428f59641202220}} 
+\index{JoueurTesteur.cpp@{JoueurTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!JoueurTesteur.cpp@{JoueurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}}}]{,  }\item[{Constructeur}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000018}{Test}}]constructeur qui prend en paramètre les informations du joueur. cas valide \end{DoxyRefDesc}
+\mbox{\Hypertarget{JoueurTesteur_8cpp_af3f4beb244ab7485b3d5965a68e49a44}\label{JoueurTesteur_8cpp_af3f4beb244ab7485b3d5965a68e49a44}} 
+\index{JoueurTesteur.cpp@{JoueurTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!JoueurTesteur.cpp@{JoueurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}}}]{,  }\item[{Constructeur\+Age\+Invalide}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000020}{Test}}]constructeur qui prend en paramètre une date invalide. lance une erreur de précondition cas invalide \+: age non valide car 15 $<$= age$<$= 17. \end{DoxyRefDesc}
+\mbox{\Hypertarget{JoueurTesteur_8cpp_a69a14562a3c7296aaed168fdde45baef}\label{JoueurTesteur_8cpp_a69a14562a3c7296aaed168fdde45baef}} 
+\index{JoueurTesteur.cpp@{JoueurTesteur.cpp}!TEST@{TEST}}
+\index{TEST@{TEST}!JoueurTesteur.cpp@{JoueurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST()}{TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily TEST (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}}}]{,  }\item[{Constructeur\+Position\+Invalide}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000019}{Test}}]constructeur qui prend en paramètre une position invalide. lance une erreur de précondition cas invalide \+: position invalide. \end{DoxyRefDesc}
+\mbox{\Hypertarget{JoueurTesteur_8cpp_a03f5604dc9b44334fae3ad5d9ac83f5a}\label{JoueurTesteur_8cpp_a03f5604dc9b44334fae3ad5d9ac83f5a}} 
+\index{JoueurTesteur.cpp@{JoueurTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!JoueurTesteur.cpp@{JoueurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnJoueur}{Un\+Joueur}}}]{,  }\item[{asg\+Position}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000022}{Test}}]Test de la méthode asg\+Position() Cas valide\+: vérifier la valeur de retour de la position du joueur après l\textquotesingle{}assignation. Cas invalide\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{JoueurTesteur_8cpp_a4854e0bb0f42c5f1740ae5885cc34fb6}\label{JoueurTesteur_8cpp_a4854e0bb0f42c5f1740ae5885cc34fb6}} 
+\index{JoueurTesteur.cpp@{JoueurTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!JoueurTesteur.cpp@{JoueurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnJoueur}{Un\+Joueur}}}]{,  }\item[{req\+Personne\+Formate}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000023}{Test}}]Test de la méthode req\+Personne\+Formate() Cas valides\+: vérifier le retour des informations sur le joueur. Cas invalides\+: aucun \end{DoxyRefDesc}
+\mbox{\Hypertarget{JoueurTesteur_8cpp_a24b27e01e44f7d8c75016ff9fef8b2e2}\label{JoueurTesteur_8cpp_a24b27e01e44f7d8c75016ff9fef8b2e2}} 
+\index{JoueurTesteur.cpp@{JoueurTesteur.cpp}!TEST\_F@{TEST\_F}}
+\index{TEST\_F@{TEST\_F}!JoueurTesteur.cpp@{JoueurTesteur.cpp}}
+\doxysubsubsection{\texorpdfstring{TEST\_F()}{TEST\_F()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily TEST\+\_\+F (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classUnJoueur}{Un\+Joueur}}}]{,  }\item[{req\+Position}]{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Test}
+\item[\mbox{\hyperlink{test__test000021}{Test}}]Test de la méthode req\+Position() Cas valide\+: vérifier la valeur de retour de la position du joueur Cas invalide\+: aucun \end{DoxyRefDesc}

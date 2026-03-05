@@ -1,0 +1,6 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" title=" " alt="" coords="5,35,144,61"/>
+<area shape="rect" id="node2" href="$classhockey_1_1PersonneException.html" title="Classe de parent dérivant elle aussi d&#39;une autre classe runtime_error issu de la librairie standard." alt="" coords="192,35,391,61"/>
+<area shape="rect" id="node3" href="$classhockey_1_1PersonneAbsenteException.html" title="Classe dérivée de la classe PersonneException cette exception est lancée lorsque l&#39;utilisateur essaie..." alt="" coords="439,5,691,32"/>
+<area shape="rect" id="node4" href="$classhockey_1_1PersonneDejaPresenteException.html" title="Classe dérivée de la classe PersonneException cette exception est lancée lorsque l&#39;utilisateur essaie..." alt="" coords="453,57,676,98"/>
+</map>

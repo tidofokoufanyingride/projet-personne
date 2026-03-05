@@ -1,0 +1,13 @@
+<map id="Personne.h" name="Personne.h">
+<area shape="rect" id="node1" title="prototype de la classe parent(virtuelle pure) Personne" alt="" coords="367,5,462,32"/>
+<area shape="rect" id="node2" href="$Annuaire_8h.html" title="prototype de la classe Annuaire" alt="" coords="142,80,234,107"/>
+<area shape="rect" id="node4" href="$AnnuaireTesteur_8cpp.html" title="tests de la classe Annuaire" alt="" coords="136,155,325,181"/>
+<area shape="rect" id="node5" href="$Entraineur_8h.html" title="Implementation de la classe Entraineur dérivé de la classe Personne." alt="" coords="310,80,410,107"/>
+<area shape="rect" id="node7" href="$Joueur_8h.html" title="prototype de la classe Joueur dérivé de la classe Personne" alt="" coords="433,80,508,107"/>
+<area shape="rect" id="node10" href="$Personne_8cpp.html" title="Implémentation de la classe parent Personne." alt="" coords="532,80,641,107"/>
+<area shape="rect" id="node11" href="$PersonneTesteur_8cpp.html" title="tests de la classe Personne" alt="" coords="666,80,857,107"/>
+<area shape="rect" id="node3" href="$Annuaire_8cpp.html" title="Implementation de la classe Annuaire." alt="" coords="5,155,112,181"/>
+<area shape="rect" id="node6" href="$EntraineurTesteur_8cpp.html" title="tests de la classe Entraineur" alt="" coords="350,155,549,181"/>
+<area shape="rect" id="node8" href="$Joueur_8cpp.html" title="Implementation de la classe Joueur dérivé de la classe Personne." alt="" coords="769,155,858,181"/>
+<area shape="rect" id="node9" href="$JoueurTesteur_8cpp.html" title="tests de la classe Joueur" alt="" coords="573,155,745,181"/>
+</map>

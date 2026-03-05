@@ -1,0 +1,158 @@
+\hypertarget{classhockey_1_1Joueur}{}\doxysection{hockey\+::Joueur Class Reference}
+\label{classhockey_1_1Joueur}\index{hockey::Joueur@{hockey::Joueur}}
+
+
+Classe de dérivé de classe \mbox{\hyperlink{classhockey_1_1Personne}{Personne}}.  
+
+
+
+
+{\ttfamily \#include $<$Joueur.\+h$>$}
+
+
+
+Inheritance diagram for hockey\+::Joueur\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=181pt]{classhockey_1_1Joueur__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for hockey\+::Joueur\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=181pt]{classhockey_1_1Joueur__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classhockey_1_1Joueur_a7a85c9d9194055949224c0270af710b8}{Joueur}} (const std\+::string \&p\+\_\+nom, const std\+::string \&p\+\_\+prenom, const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&p\+\_\+date\+Naissance, const std\+::string \&p\+\_\+telephone, const std\+::string \&p\+\_\+position)
+\begin{DoxyCompactList}\small\item\em Constructeur avec passage de paramètres. Construction d\textquotesingle{}un objet \mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}} à partir des paramètres passées. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classhockey_1_1Joueur_a7c9bc7262096861271b4e0431dcd1693}{req\+Position}} () const
+\begin{DoxyCompactList}\small\item\em Accesseur de la position du joueur. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classhockey_1_1Joueur_aedf1c4bc63be2ccb3473104d4d0b415b}{asg\+Position}} (const std\+::string \&p\+\_\+position)
+\begin{DoxyCompactList}\small\item\em Assignation d\textquotesingle{}une position au joueur. \end{DoxyCompactList}\item 
+virtual std\+::string \mbox{\hyperlink{classhockey_1_1Joueur_ab3d6b15e55aa765807e4960108f7db29}{req\+Personne\+Formate}} () const
+\begin{DoxyCompactList}\small\item\em Affichage des informations du joueur. \end{DoxyCompactList}\item 
+virtual std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classhockey_1_1Personne}{Personne}} $>$ \mbox{\hyperlink{classhockey_1_1Joueur_a30d16e8395d32fb9cd5b83857ba9be1a}{clone}} () const
+\begin{DoxyCompactList}\small\item\em Clone de personne. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe de dérivé de classe \mbox{\hyperlink{classhockey_1_1Personne}{Personne}}. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classhockey_1_1Joueur_a7a85c9d9194055949224c0270af710b8}\label{classhockey_1_1Joueur_a7a85c9d9194055949224c0270af710b8}} 
+\index{hockey::Joueur@{hockey::Joueur}!Joueur@{Joueur}}
+\index{Joueur@{Joueur}!hockey::Joueur@{hockey::Joueur}}
+\doxysubsubsection{\texorpdfstring{Joueur()}{Joueur()}}
+{\footnotesize\ttfamily hockey\+::\+Joueur\+::\+Joueur (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{p\+\_\+nom,  }\item[{const std\+::string \&}]{p\+\_\+prenom,  }\item[{const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&}]{p\+\_\+date\+Naissance,  }\item[{const std\+::string \&}]{p\+\_\+telephone,  }\item[{const std\+::string \&}]{p\+\_\+position }\end{DoxyParamCaption})}
+
+
+
+Constructeur avec passage de paramètres. Construction d\textquotesingle{}un objet \mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}} à partir des paramètres passées. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em p\+\_\+nom} & est de type string qui est le nom du joueur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+prenom} & est de type string qui est le prénom du joueur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+date\+Naissance} & est de type Date qui est la date de naissance du joueur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+telephone} & est de type string qui est le numéro de téléphone du joueur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+position} & est de type string qui est la position du joueur. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+p\+\_\+position doit être une position parmi (ailier, centre, défenseur. gardien). 
+
+p\+\_\+date\+Naissance doit être entre 15 et 17 ans. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+m\+\_\+position prend la valeur de p\+\_\+position. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classhockey_1_1Joueur_aedf1c4bc63be2ccb3473104d4d0b415b}\label{classhockey_1_1Joueur_aedf1c4bc63be2ccb3473104d4d0b415b}} 
+\index{hockey::Joueur@{hockey::Joueur}!asgPosition@{asgPosition}}
+\index{asgPosition@{asgPosition}!hockey::Joueur@{hockey::Joueur}}
+\doxysubsubsection{\texorpdfstring{asgPosition()}{asgPosition()}}
+{\footnotesize\ttfamily void hockey\+::\+Joueur\+::asg\+Position (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{p\+\_\+position }\end{DoxyParamCaption})}
+
+
+
+Assignation d\textquotesingle{}une position au joueur. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em p\+\_\+position} & la nouvelle position du joueur. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+p\+\_\+position doit être dans les position connues. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+m\+\_\+position prend la valeur de p\+\_\+position 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classhockey_1_1Joueur_a30d16e8395d32fb9cd5b83857ba9be1a}\label{classhockey_1_1Joueur_a30d16e8395d32fb9cd5b83857ba9be1a}} 
+\index{hockey::Joueur@{hockey::Joueur}!clone@{clone}}
+\index{clone@{clone}!hockey::Joueur@{hockey::Joueur}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classhockey_1_1Personne}{Personne}} $>$ hockey\+::\+Joueur\+::clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Clone de personne. 
+
+\begin{DoxyReturn}{Returns}
+un pointeur qui pointe vers une personne de type \mbox{\hyperlink{classhockey_1_1Joueur}{Joueur}}. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classhockey_1_1Personne}{hockey\+::\+Personne}}.
+
+\mbox{\Hypertarget{classhockey_1_1Joueur_ab3d6b15e55aa765807e4960108f7db29}\label{classhockey_1_1Joueur_ab3d6b15e55aa765807e4960108f7db29}} 
+\index{hockey::Joueur@{hockey::Joueur}!reqPersonneFormate@{reqPersonneFormate}}
+\index{reqPersonneFormate@{reqPersonneFormate}!hockey::Joueur@{hockey::Joueur}}
+\doxysubsubsection{\texorpdfstring{reqPersonneFormate()}{reqPersonneFormate()}}
+{\footnotesize\ttfamily string hockey\+::\+Joueur\+::req\+Personne\+Formate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Affichage des informations du joueur. 
+
+\begin{DoxyReturn}{Returns}
+Les informations sur le joueur en une string. 
+\end{DoxyReturn}
+
+
+Reimplemented from \mbox{\hyperlink{classhockey_1_1Personne_ae67b3d253c1fa8a090dd8040ca1e8ccc}{hockey\+::\+Personne}}.
+
+\mbox{\Hypertarget{classhockey_1_1Joueur_a7c9bc7262096861271b4e0431dcd1693}\label{classhockey_1_1Joueur_a7c9bc7262096861271b4e0431dcd1693}} 
+\index{hockey::Joueur@{hockey::Joueur}!reqPosition@{reqPosition}}
+\index{reqPosition@{reqPosition}!hockey::Joueur@{hockey::Joueur}}
+\doxysubsubsection{\texorpdfstring{reqPosition()}{reqPosition()}}
+{\footnotesize\ttfamily const string \& hockey\+::\+Joueur\+::req\+Position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Accesseur de la position du joueur. 
+
+\begin{DoxyReturn}{Returns}
+la position 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Joueur_8h}{Joueur.\+h}}\item 
+\mbox{\hyperlink{Joueur_8cpp}{Joueur.\+cpp}}\end{DoxyCompactItemize}

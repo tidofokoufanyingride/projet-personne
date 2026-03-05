@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AnnuaireGUI</class>
+ <widget class="QMainWindow" name="AnnuaireGUI">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>AnnuaireGUI</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QTextEdit" name="affichage">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>10</y>
+      <width>501</width>
+      <height>441</height>
+     </rect>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuMenu">
+    <property name="title">
+     <string>Menu</string>
+    </property>
+    <widget class="QMenu" name="menuAjouter_une_personne_l_annuaire">
+     <property name="title">
+      <string>Ajouter une personne à l'annuaire</string>
+     </property>
+     <addaction name="actionun_joueur"/>
+     <addaction name="actionun_entraineur"/>
+    </widget>
+    <addaction name="menuAjouter_une_personne_l_annuaire"/>
+    <addaction name="actionSupprimer_une_personne"/>
+    <addaction name="actionQuitter"/>
+   </widget>
+   <addaction name="menuMenu"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionQuitter">
+   <property name="text">
+    <string>Quitter</string>
+   </property>
+  </action>
+  <action name="actionun_joueur">
+   <property name="text">
+    <string>un joueur</string>
+   </property>
+  </action>
+  <action name="actionun_entraineur">
+   <property name="text">
+    <string>un entraineur</string>
+   </property>
+  </action>
+  <action name="actionjoueur">
+   <property name="text">
+    <string>joueur</string>
+   </property>
+  </action>
+  <action name="actionentraineur">
+   <property name="text">
+    <string>entraineur</string>
+   </property>
+  </action>
+  <action name="actionSupprimer_une_personne">
+   <property name="text">
+    <string>Supprimer une personne</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>actionQuitter</sender>
+   <signal>triggered()</signal>
+   <receiver>AnnuaireGUI</receiver>
+   <slot>close()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>-1</x>
+     <y>-1</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>399</x>
+     <y>299</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>actionun_joueur</sender>
+   <signal>triggered()</signal>
+   <receiver>AnnuaireGUI</receiver>
+   <slot>dialogJoueur()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>-1</x>
+     <y>-1</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>399</x>
+     <y>299</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>actionun_entraineur</sender>
+   <signal>triggered()</signal>
+   <receiver>AnnuaireGUI</receiver>
+   <slot>dialogEntraineur()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>-1</x>
+     <y>-1</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>399</x>
+     <y>299</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>actionSupprimer_une_personne</sender>
+   <signal>triggered()</signal>
+   <receiver>AnnuaireGUI</receiver>
+   <slot>dialogSupprimer()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>-1</x>
+     <y>-1</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>399</x>
+     <y>299</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+ <slots>
+  <slot>dialogJoueur()</slot>
+  <slot>dialogEntraineur()</slot>
+  <slot>dialogSupprimer()</slot>
+ </slots>
+</ui>

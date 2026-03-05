@@ -1,0 +1,156 @@
+\hypertarget{classhockey_1_1Entraineur}{}\doxysection{hockey\+::Entraineur Class Reference}
+\label{classhockey_1_1Entraineur}\index{hockey::Entraineur@{hockey::Entraineur}}
+
+
+Classe dérivée de la classe \mbox{\hyperlink{classhockey_1_1Personne}{Personne}}.  
+
+
+
+
+{\ttfamily \#include $<$Entraineur.\+h$>$}
+
+
+
+Inheritance diagram for hockey\+::Entraineur\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=187pt]{classhockey_1_1Entraineur__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for hockey\+::Entraineur\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=187pt]{classhockey_1_1Entraineur__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classhockey_1_1Entraineur_a8a48a56976b9c22393d12c23b9f7b485}{Entraineur}} (const std\+::string \&p\+\_\+nom, const std\+::string \&p\+\_\+prenom, const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&p\+\_\+date\+Naissance, const std\+::string \&p\+\_\+telephone, const std\+::string \&p\+\_\+num\+RAMQ, char p\+\_\+sexe)
+\begin{DoxyCompactList}\small\item\em Constructeur avec passage de paramètres. Construction d\textquotesingle{}un objet \mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}} à partir des paramètres passées. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{classhockey_1_1Entraineur_a7f9bb4ef1197e785be0cd7e506f26bbd}{req\+Num\+RAMQ}} () const
+\begin{DoxyCompactList}\small\item\em Accesseur du numéro de RAMQ de l\textquotesingle{}entraineur. \end{DoxyCompactList}\item 
+char \mbox{\hyperlink{classhockey_1_1Entraineur_ae8ad3d00a7bb335ac23ebcdc06dc100c}{req\+Sexe}} () const
+\begin{DoxyCompactList}\small\item\em Accesseur du sexe de l\textquotesingle{}entraineur. \end{DoxyCompactList}\item 
+virtual std\+::string \mbox{\hyperlink{classhockey_1_1Entraineur_a376149c10b8541c45d703682d41d80f3}{req\+Personne\+Formate}} () const
+\begin{DoxyCompactList}\small\item\em Affichage des informations de l\textquotesingle{}entraineur. \end{DoxyCompactList}\item 
+virtual std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classhockey_1_1Personne}{Personne}} $>$ \mbox{\hyperlink{classhockey_1_1Entraineur_a33665b21af9f02b6ac5ee6f19803230f}{clone}} () const
+\begin{DoxyCompactList}\small\item\em Clone de personne. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe dérivée de la classe \mbox{\hyperlink{classhockey_1_1Personne}{Personne}}. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classhockey_1_1Entraineur_a8a48a56976b9c22393d12c23b9f7b485}\label{classhockey_1_1Entraineur_a8a48a56976b9c22393d12c23b9f7b485}} 
+\index{hockey::Entraineur@{hockey::Entraineur}!Entraineur@{Entraineur}}
+\index{Entraineur@{Entraineur}!hockey::Entraineur@{hockey::Entraineur}}
+\doxysubsubsection{\texorpdfstring{Entraineur()}{Entraineur()}}
+{\footnotesize\ttfamily hockey\+::\+Entraineur\+::\+Entraineur (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{p\+\_\+nom,  }\item[{const std\+::string \&}]{p\+\_\+prenom,  }\item[{const \mbox{\hyperlink{classutil_1_1Date}{util\+::\+Date}} \&}]{p\+\_\+date\+Naissance,  }\item[{const std\+::string \&}]{p\+\_\+telephone,  }\item[{const std\+::string \&}]{p\+\_\+num\+RAMQ,  }\item[{char}]{p\+\_\+sexe }\end{DoxyParamCaption})}
+
+
+
+Constructeur avec passage de paramètres. Construction d\textquotesingle{}un objet \mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}} à partir des paramètres passées. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in}}  & {\em p\+\_\+nom} & est de type string qui est le nom de l\textquotesingle{}entraineur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+prenom} & est de type string qui est le prénom de l\textquotesingle{}entraineur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+date\+Naissance} & est de type Date qui est la date de naissance de l\textquotesingle{}entraineur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+telephone} & est de type string qui est le numéro de téléphone de l\textquotesingle{}entraineur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+num\+RAMQ} & est de type string qui est le numéro de RAMQ de l\textquotesingle{}entraineur. \\
+\hline
+\mbox{\texttt{ in}}  & {\em p\+\_\+sexe} & est de type char qui est le sexe de l\textquotesingle{}entraineur. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+p\+\_\+sexe doit être soit F ou M. 
+
+p\+\_\+num\+RAMQ validé par la fonction valider\+Format\+Num\+RAMQ. 
+
+un entraineur doit être majeur (age $>$= 18 ans). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+m\+\_\+num\+RAMQ prend la valeur de p\+\_\+num\+RAMQ. 
+
+m\+\_\+sexe prend la valeur de p\+\_\+sexe. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classhockey_1_1Entraineur_a33665b21af9f02b6ac5ee6f19803230f}\label{classhockey_1_1Entraineur_a33665b21af9f02b6ac5ee6f19803230f}} 
+\index{hockey::Entraineur@{hockey::Entraineur}!clone@{clone}}
+\index{clone@{clone}!hockey::Entraineur@{hockey::Entraineur}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classhockey_1_1Personne}{Personne}} $>$ hockey\+::\+Entraineur\+::clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Clone de personne. 
+
+\begin{DoxyReturn}{Returns}
+un pointeur qui pointe vers une personne de type \mbox{\hyperlink{classhockey_1_1Entraineur}{Entraineur}}. 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classhockey_1_1Personne}{hockey\+::\+Personne}}.
+
+\mbox{\Hypertarget{classhockey_1_1Entraineur_a7f9bb4ef1197e785be0cd7e506f26bbd}\label{classhockey_1_1Entraineur_a7f9bb4ef1197e785be0cd7e506f26bbd}} 
+\index{hockey::Entraineur@{hockey::Entraineur}!reqNumRAMQ@{reqNumRAMQ}}
+\index{reqNumRAMQ@{reqNumRAMQ}!hockey::Entraineur@{hockey::Entraineur}}
+\doxysubsubsection{\texorpdfstring{reqNumRAMQ()}{reqNumRAMQ()}}
+{\footnotesize\ttfamily const string \& hockey\+::\+Entraineur\+::req\+Num\+RAMQ (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Accesseur du numéro de RAMQ de l\textquotesingle{}entraineur. 
+
+\begin{DoxyReturn}{Returns}
+le numéro de RAMQ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classhockey_1_1Entraineur_a376149c10b8541c45d703682d41d80f3}\label{classhockey_1_1Entraineur_a376149c10b8541c45d703682d41d80f3}} 
+\index{hockey::Entraineur@{hockey::Entraineur}!reqPersonneFormate@{reqPersonneFormate}}
+\index{reqPersonneFormate@{reqPersonneFormate}!hockey::Entraineur@{hockey::Entraineur}}
+\doxysubsubsection{\texorpdfstring{reqPersonneFormate()}{reqPersonneFormate()}}
+{\footnotesize\ttfamily string hockey\+::\+Entraineur\+::req\+Personne\+Formate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Affichage des informations de l\textquotesingle{}entraineur. 
+
+\begin{DoxyReturn}{Returns}
+Les informations sur l\textquotesingle{}entraineur en une string. 
+\end{DoxyReturn}
+
+
+Reimplemented from \mbox{\hyperlink{classhockey_1_1Personne_ae67b3d253c1fa8a090dd8040ca1e8ccc}{hockey\+::\+Personne}}.
+
+\mbox{\Hypertarget{classhockey_1_1Entraineur_ae8ad3d00a7bb335ac23ebcdc06dc100c}\label{classhockey_1_1Entraineur_ae8ad3d00a7bb335ac23ebcdc06dc100c}} 
+\index{hockey::Entraineur@{hockey::Entraineur}!reqSexe@{reqSexe}}
+\index{reqSexe@{reqSexe}!hockey::Entraineur@{hockey::Entraineur}}
+\doxysubsubsection{\texorpdfstring{reqSexe()}{reqSexe()}}
+{\footnotesize\ttfamily char hockey\+::\+Entraineur\+::req\+Sexe (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Accesseur du sexe de l\textquotesingle{}entraineur. 
+
+\begin{DoxyReturn}{Returns}
+le sexe 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Entraineur_8h}{Entraineur.\+h}}\item 
+Entraineur.\+cpp\end{DoxyCompactItemize}
